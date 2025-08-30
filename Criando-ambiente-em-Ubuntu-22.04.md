@@ -55,6 +55,7 @@ Configuração no Apache. Criei um arquivo em /etc/apache2/sites-available/kitan
         ErrorLog ${APACHE_LOG_DIR}/kitanda.org.error.log
         CustomLog ${APACHE_LOG_DIR}/kitanda.org.access.log combined
 </VirtualHost>
+```
 
 Habilitando site e módulo rewrite
 ```bash
