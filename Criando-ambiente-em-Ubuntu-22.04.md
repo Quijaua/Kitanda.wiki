@@ -1,7 +1,7 @@
 ```bash
 apt update
 apt upgrade
-apt install mysql-server apache2 php-mysql php-mysql php-curl php-mbstring php-cli unzip libapache2-mod-php
+apt install mysql-server apache2 php-mysql php-curl php-mbstring php-cli unzip libapache2-mod-php
 ```
 
 Criando banco de dados
