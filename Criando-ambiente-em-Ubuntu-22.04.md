@@ -1,13 +1,17 @@
+``bash
 apt update
 apt upgrade
 apt install mysql-server apache2 php-mysql php-mysql php-curl php-mbstring php-cli unzip libapache2-mod-php
+``
 
+Criando banco de dados
+``mysql
 mysql> create database kitanda;
 mysql> CREATE USER 'kitanda'@'localhost' IDENTIFIED BY 'suasenha';
 mysql> GRANT ALL PRIVILEGES ON kitanda.* TO 'kitanda'@'localhost';
 mysql> flush privileges;
 mysql> quit
-
+``
 
 git clone https://github.com/Quijaua/Kitanda.git
 cd Kitanda/
