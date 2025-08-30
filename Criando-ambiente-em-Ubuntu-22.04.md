@@ -39,7 +39,7 @@ chown -R www-data: .
 vendor/bin/phinx seed:run
 ```
 
-Configuração no Apache
+Configuração no Apache. Criei um arquivo em /etc/apache2/sites-available/kitanda.org.conf
 ```apache
 <VirtualHost *:80>
         ServerName kitanda.org
@@ -56,8 +56,10 @@ Configuração no Apache
         CustomLog ${APACHE_LOG_DIR}/kitanda.org.access.log combined
 </VirtualHost>
 
-/etc/apache2/sites-available/kitanda.org.conf
-
+Habilitando site e módulo rewrite
+```bash
 a2ensite kitanda.org
 a2enmod rewrite
 systemctl restart apache2
+```
+
