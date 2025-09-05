@@ -19,7 +19,7 @@ git clone https://github.com/Quijaua/Kitanda.git
 cd Kitanda/
 git checkout develop
 mkdir /var/www/kitanda.org
-cp -r * .env_example .htaccess /var/www/kitanda.com/
+cp -r * .env_example .htaccess /var/www/kitanda.org/
 cd /var/www/kitanda.org/
 ```
 
